@@ -15,7 +15,7 @@ export const CONFIG = {
    * Deploy apps-script/Code.gs from your spreadsheet (Extensions -> Apps Script)
    * as a Web App ("Anyone" access) and paste the Web App URL below.
    */
-  APPS_SCRIPT_URL: "",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwgKdD3s2CqTtwobl5dhIDbVj-5UhSQid4N2v2Z3YgY4aOqWpY-jFKt3vDbRn6T3sAR/exec",
 
   /**
    * OPTION 2 (Official Google Sheets API v4 — Auto-Discovers All Tabs):
