@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left-side color-coded folder tabs -->
+    <aside class="tab-rail" aria-label="Page navigation">
+      <nav id="tab-nav" class="tab-nav" role="navigation"></nav>
+    </aside>
+
+    <!-- Main page content stage -->
+    <main id="page-stage" class="page-stage" aria-live="polite">
+      <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+      <article id="page-content" class="page-card">
+        <div class="loading-state" id="loading-state">
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading content from spreadsheet&hellip;</p>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
